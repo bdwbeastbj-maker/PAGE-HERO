@@ -1,0 +1,24 @@
+p {
+    color: aqua;
+}
+
+h1 {
+    color: red;
+}
+
+h3 {
+    color: blueviolet;
+}
+
+.class1 {
+    text-align: center;
+    color: rgb(24, 24, 23);
+    margin: auto;
+    font-size: 2em;
+    font-style: lobster;
+    font-family: Arial, Helvetica, serif;
+    font-weight: 1000;
+    padding: 150px;
+    background-image: url("Facebook - Google Chrome 17_05_2025 15_33_03 (2).png");
+    background-attachment: fixed;
+}
