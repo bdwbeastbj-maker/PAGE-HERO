@@ -1,0 +1,106 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom right, #ff4e50, #ff9a9e);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: white;
+}
+
+.container {
+    margin-top: 100px;
+}
+
+h1 {
+    font-size: 3em;
+    animation: glow 2s infinite alternate;
+}
+
+p {
+    font-size: 1.5em;
+}
+
+.heart {
+    font-size: 5em;
+    animation: beat 1s infinite;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 30px;
+    background-color: white;
+    color: #ff4e50;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #ffe6e6;
+    transform: scale(1.1);
+}
+
+@keyframes beat {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px white; }
+    to { text-shadow: 0 0 20px pink; }
+}
+.name {
+    font-size: 4em;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    animation: shine 2s infinite alternate;
+}
+
+@keyframes shine {
+    from {
+        text-shadow: 0 0 10px white, 0 0 20px pink;
+    }
+    to {
+        text-shadow: 0 0 20px white, 0 0 40px red;
+    }
+}
+.photo-container {
+    position: relative;
+    display: inline-block;
+    margin: 30px 0;
+}
+
+.photo {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 0 25px pink;
+}
+
+/* Coeurs animés */
+.photo-container .heart {
+    position: absolute;
+    font-size: 30px;
+    animation: float 3s infinite ease-in-out;
+}
+
+/* Positions différentes */
+.heart1 { top: -20px; left: 20px; }
+.heart2 { top: 20px; right: -20px; }
+.heart3 { bottom: -20px; left: 40px; }
+.heart4 { bottom: 20px; right: -20px; }
+
+/* Animation */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
